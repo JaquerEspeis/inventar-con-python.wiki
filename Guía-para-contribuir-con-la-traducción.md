@@ -50,3 +50,18 @@ Su aporte ya está en su repositorio, el paso final es solicitar que sea añadid
 ---
 
 Nota: El contenido de esta página está basado en la [Guía para contribuir en la traducción](https://python-docs-es.readthedocs.io/es/3.7/CONTRIBUTING.html) del proyecto de traducción al español de la documentación de Python3. 
+
+
+# Pautas de traducción de libro
+
+Estas pautas deben guiarle en la traducción o revisión de algún capítulo. 
+
+El texto está escrito desde una perspectiva femenina, de modo que se habla de la jugadora o las programadoras. 
+
+La traducción se está haciendo en formato [Markdwon](https://es.wikipedia.org/wiki/Markdown), siguiendo el estilo que entiende GitHub. Puede consultar la guía ["Mastering Markdown"](https://guides.github.com/features/mastering-markdown/) (en inglés) para comprender este formato.
+
+El código fuente completo debe estar en español. Guarde el código fuente en la carpeta `código`.
+En la medida de lo posible incluya los enlaces a la herramienta `diff` para el código en español. 
+
+Si debe crear nuevas imágenes o diagramas que ilustran algunos conceptos o ejemplos del código guárdelos en la capeta `images`. Utilice como nombre de las imágenes el mismo que tienen en la versión original, en inglés, del libro. 
+
