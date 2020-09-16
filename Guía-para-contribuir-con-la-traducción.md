@@ -60,8 +60,23 @@ El texto está escrito desde una perspectiva femenina, de modo que se habla de l
 
 La traducción se está haciendo en formato [Markdwon](https://es.wikipedia.org/wiki/Markdown), siguiendo el estilo que entiende GitHub. Puede consultar la guía ["Mastering Markdown"](https://guides.github.com/features/mastering-markdown/) (en inglés) para comprender este formato.
 
-El código fuente completo debe estar en español. Guarde el código fuente en la carpeta `código`.
-En la medida de lo posible incluya los enlaces a la herramienta `diff` para el código en español. 
+El código fuente completo debe estar en español. Guarde el código fuente en la carpeta `código`. En la medida de lo posible incluya los enlaces a la herramienta `diff` para el código en español. 
 
 Si debe crear nuevas imágenes o diagramas que ilustran algunos conceptos o ejemplos del código guárdelos en la capeta `images`. Utilice como nombre de las imágenes el mismo que tienen en la versión original, en inglés, del libro. 
 
+
+**¿Cómo eliminar los números de línea de un archivo y añadirlos nuevamente?**
+
+Al traducir el código fuente se copia el que aparece en la versión en inglés del libro y se pega en un archivo nuevo. Al hacer esto se copian también los números de línea que tiene el código en la versión original del texto. Lo cual es incómodo pues para probar el correcto funcionamiento del código traducido se necesitan eliminar y luego para volver a incluir el código en la versión traducida del texto necesitamos añadirlos de nuevo.  Con dos comandos de terminal se puede hacer esto más sencillo. 
+
+Una vez copiado el código en un archivo nuevo, se eliminan los números de línea con el comando:
+
+`sed -E 's/[^.]*\.[ ]?//' <archivo_numeros.py> > <archivo_sin_numeros.py>`
+
+Debe escribir el nombre del archivo con números de línea en `<archivo_numeros.py>` y el nombre de archivo que le quiere dar al resultado (sin números de línea) en `<archivo_sin_numeros.py>`.
+
+Para añadir nuevamente los números puede utilizar el comando:
+
+`nl -ba -s'. ' -wN <archivo_sin_numeros.py> > <archivo_con_numeros.py>`
+
+_Nota:_ la `N` después de la `-w` debe cambiarla por el número de espacios que ocuparán los números. Es decir si el archivo tiene decenas de líneas puede poner un valor de 2, pero si tiene cien o más lineas deberá poner un 3. 
